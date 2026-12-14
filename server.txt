@@ -1,0 +1,5 @@
+Ubuntu
+Windows
+Jellyfin
+ZeusFlix
+Mac
